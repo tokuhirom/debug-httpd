@@ -1,5 +1,23 @@
 # Changelog
 
+## [v0.0.8](https://github.com/tokuhirom/debug-httpd/compare/v0.0.7...v0.0.8) - 2026-12-19
+
+- Update actions/checkout action to v6 by @renovate[bot] in https://github.com/tokuhirom/debug-httpd/pull/33
+- Update actions/create-github-app-token action to v2 by @renovate[bot] in https://github.com/tokuhirom/debug-httpd/pull/34
+- Update dependency go to 1.27 by @renovate[bot] in https://github.com/tokuhirom/debug-httpd/pull/36
+- Update golang Docker tag to v1.27 by @renovate[bot] in https://github.com/tokuhirom/debug-httpd/pull/37
+- Update actions/checkout action to v7 by @renovate[bot] in https://github.com/tokuhirom/debug-httpd/pull/45
+- Update softprops/action-gh-release action to v3 by @renovate[bot] in https://github.com/tokuhirom/debug-httpd/pull/44
+- Update actions/setup-go action to v7 by @renovate[bot] in https://github.com/tokuhirom/debug-httpd/pull/46
+- Update actions/create-github-app-token action to v3 by @renovate[bot] in https://github.com/tokuhirom/debug-httpd/pull/43
+- Update docker/metadata-action action to v6 by @renovate[bot] in https://github.com/tokuhirom/debug-httpd/pull/42
+- Update docker/setup-buildx-action action to v4 by @renovate[bot] in https://github.com/tokuhirom/debug-httpd/pull/40
+- Update docker/setup-qemu-action action to v4 by @renovate[bot] in https://github.com/tokuhirom/debug-httpd/pull/39
+- Update docker/login-action action to v4 by @renovate[bot] in https://github.com/tokuhirom/debug-httpd/pull/38
+- Update docker/build-push-action action to v7 by @renovate[bot] in https://github.com/tokuhirom/debug-httpd/pull/41
+- Migrate from Renovate to Dependabot by @tokuhirom in https://github.com/tokuhirom/debug-httpd/pull/47
+- tagpr を GitHub App なしで動かす by @tokuhirom in https://github.com/tokuhirom/debug-httpd/pull/48
+
 ## [v0.0.7](https://github.com/tokuhirom/debug-httpd/compare/v0.0.6...v0.0.7) - 2026-01-21
 - Add tagpr configuration for automated versioning by @tokuhirom in https://github.com/tokuhirom/debug-httpd/pull/31
 
