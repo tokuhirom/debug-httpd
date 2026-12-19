@@ -16,7 +16,7 @@ env:
   IMAGE_NAME: ${{ github.repository }}
 
 jobs:
-  test:
+  release-test:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -39,7 +39,7 @@ jobs:
         run: make integration-test
 
   release:
-    needs: test
+    needs: release-test
     runs-on: ubuntu-latest
     permissions:
       contents: write
