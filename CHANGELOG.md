@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.9](https://github.com/tokuhirom/debug-httpd/compare/v0.0.8...v0.0.9) - 2026-12-19
+
+- GitHub Actions を commit SHA で固定 by @tokuhirom in https://github.com/tokuhirom/debug-httpd/pull/49
+
 ## [v0.0.8](https://github.com/tokuhirom/debug-httpd/compare/v0.0.7...v0.0.8) - 2026-12-19
 
 - Update actions/checkout action to v6 by @renovate[bot] in https://github.com/tokuhirom/debug-httpd/pull/33
