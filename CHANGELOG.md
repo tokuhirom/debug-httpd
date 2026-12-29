@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.0.10](https://github.com/tokuhirom/debug-httpd/compare/v0.0.9...v0.0.10) - 2026-12-29
+
+- Rename release workflow's test job to release-test by @tokuhirom in https://github.com/tokuhirom/debug-httpd/pull/52
+- Immutable Releases に対応したリリース手順に変更する by @tokuhirom in https://github.com/tokuhirom/debug-httpd/pull/55
+- Bump softprops/action-gh-release from 3.0.6 to 3.1.0 by @dependabot[bot] in https://github.com/tokuhirom/debug-httpd/pull/56
+
 ## [v0.0.9](https://github.com/tokuhirom/debug-httpd/compare/v0.0.8...v0.0.9) - 2026-12-19
 
 - GitHub Actions を commit SHA で固定 by @tokuhirom in https://github.com/tokuhirom/debug-httpd/pull/49
